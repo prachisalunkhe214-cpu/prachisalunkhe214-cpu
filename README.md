@@ -4,10 +4,13 @@
   <b>✨ Learning • Building • Exploring • Growing ✨</b>
 </p><p align="center">
   <a href="https://github.com/prachisalunkhe214-cpu">
-    <img src="https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-@prachisalunkhe214--cpu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
   </a>
   <a href="https://www.linkedin.com/in/prachi-salunkhe-7097a3385">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Prachi%20Salunkhe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
+  </a>
+  <a href="mailto:prachisalunkhe214@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Prachi"/>
   </a>
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=B983FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Passionate+about+coding;Exploring+AI%2FML+and+Cloud;Building+ideas+into+projects" alt="Typing introduction"/>
@@ -43,6 +46,11 @@ Project	Description
   <a href="https://www.linkedin.com/in/prachi-salunkhe-7097a3385">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="mailto:prachisalunkhe214@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p><p align="center">
-  💜 <b>Learning, building, and growing one project at a time!</b> 🚀
+  📧 **Email:** [prachisalunkhe214@gmail.com](mailto:prachisalunkhe214@gmail.com)
+</p><p align="center">
+  💜 **Learning, building, and growing one project at a time!** 🚀
 </p>
